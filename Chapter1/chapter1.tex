@@ -5,11 +5,15 @@ Below are some typical positions found in the Pirc.
 \section{Positional Plans}
 
 \newchessgame[id=AustrianAttack1,
-initialfigure=\thefigurecnt]
-\mainline{1.e4 d6 2. d4 Nf6 3.Nc3 g6 4. f4} 
+storefen=AustrianAttack1]
+\mainline{1.e4 d6 2. d4 Nf6 3.Nc3 g6 4. f4}
 
-\chessboard[showmover=true]
+\begin{figure}[H]
 \lfigure
+\centering
+\chessboard[showmover=true]
+\caption*{Figure.\thefigurecnt\\The defining starting position of the Austrian Attack}
+\end{figure}
 
 This is the defining position for the Austrian Attack. Black plans to 
 challenge White's central pawns with properly prepared 
@@ -53,11 +57,34 @@ storefen=PSDRam]
 \chessboard[inverse,showmover=false]
 \lfigure
 
-\section{Early deviations   5.Bd3 Nc6 }
+\section{Early devialtions 5. e5}
+\newchessgame[id=EarlyDeviatione5,
+storefen=EarlyDeviatione5]
+\mainline{1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. e5}\newline
+\chessboard[inverse,showmover]
+\lfigure
+\newline
+Black's best choices here are 5. ... Nfd7 and 5. ... dxe5.
+Let's consider the response 5. ... Nfd7
 
+\subsection{5. ... Nfd7}
+\resumechessgame[newvar]
+\mainline{5. e5 Nfd7 }
+\chessboard[inverse,showmover]
+\lfigure
+\newline
+Positionally White has on overextended his central pawn,
+note the lack of development of WHite's pieces. Black will 
+attack the bas of White's central pawn complex with c5 and
+possibly f6. \mainline{6. Nf3 c5 } Some typical pawn structures
+that arise from this position are
+
+
+\section{Early deviations  5.Bd3 Nc6 }
 \newchessgame[id=EarlyDeviationI]
 \mainline{1.e4 d6 2. d4 Nf6 3.Nc3 g6 4. f4 Bg7
 5. Bd3 Nc6} 
+
 \chessboard[inverse,showmover=false]
 \lfigure
 
@@ -87,9 +114,24 @@ White's weak f2 square.}
 \chessboard[inverse,showmover=false]
 \lfigure
 
-\xskakcomment{Black now attacks white central pawns with e5}
+% \xskakcomment{Black now attacks white central pawns with e5. Whiites}
+Black now attacks white central pawns with e5.
 
-\mainline{7... e5. 8. dxe5 dxe5 9. }
+\mainline{7... e5.}
+
+White's central dark squared complex is now under pressure, especially 
+White's d4 square. In addition, the pinned knight on f3 is awkward. Note
+Black's potential tactic with the capture ... exd4 forking the White's
+bishop and knight. Black should be aware of a potential discoverd attack on d4
+from White's queen by moving White's bishop on d3. The best move for White is 
+8. dxe5.
+
+\chessboard[inverse,showmover=false]
+
+\mainline{8. dxe5 dxe5 9. Bb5 exf4 10. Qxd8+ Rxd8 11. Bxc6+ bxc6 
+    12. Bxf4 O-O 13. h3 Bxf3! 14. gxf3 Nh5}
+      
+\chessboard[inverse,showmover=false] 
 
 \subsection{7. e5}
 
@@ -110,3 +152,47 @@ White's weak f2 square.}
 
 \chessboard[inverse,showmover=false]
 \lfigure
+
+\section{Key Position: Early deviation 5. Nf3 c5   }
+
+\newchessgame[id=EarlyDeviationCore]
+
+\mainline{1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 c5\xskakset{tag=A}}
+
+\chessboard[inverse,showmover=true]
+
+There are 3 choices: 6. Bb5+, 6.dxc5,  and 6. e5
+
+
+\subsection{6. Bb5+}
+
+\newchessgame[id=new,
+reffen=A,
+moveid=6w]
+
+\mainline{6. Bb5+}
+
+\chessboard
+
+Black has only 2 viable moves: 6. ... Nc6 or 6. ... Bd7. Any other move
+leads to White having a significant advantage. Lets consider the losing 
+alternatives starting with 6. ... Nfd7.
+
+\subsubsection{ \textit{6 ... Nfd7} }
+
+\mainline{6... Nfd7 7. cxd5 cxd5 8. e5  }
+
+\chessboard
+
+White has achieved a typical Austrian Pirc position where the White's e5 pawn 
+exerts a severe cramping influence on Blacks position. Black's critical 
+central pawn break is ... f6. Generally, White wants to not capture exf6 but
+maintain the cramping pawn on e5 and take advantage of the weakend White 
+kind-side white-color squares. White should avoid trading Queens which may 
+greatly ease Black's position. White's light squared bishop will reposition 
+to e4, and White's dark squared bishop will go to e3 to help control d4 and 
+the g1-a7 diagonal and attack Black's c5 pawn with tempo.
+
+     
+
+

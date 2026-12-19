@@ -1,16 +1,28 @@
 \documentclass[12]{book}
 \usepackage{skak}
 \usepackage{xskak}
-\usepackage{titlesec}
+\usepackage{float}
+\usepackage{caption} % Required for \caption* (no figure number)
 \xskakset{style=UF}
+
+\usepackage{titlesec}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}% Clears all default header and footer fields
+\fancyhead[L]{\parbox[t]{0.8\textwidth}{\raggedright\leftmark}}
+\fancyhead[R]{\thepage}
+\setlength{\headheight}{32pt} % Increases header height to prevent warnings
+\fancyfoot[C]{\thepage}   % Page number in the center footer
+
+
 
 % Defining the global figure counter.
 \newcounter{figurecnt}
-\setcounter{figurecnt}{1}
+\setcounter{figurecnt}{0}
 
 % Defining a command to label a figure.
 \newcommand{\lfigure}{
-    \textbf{\thefigurecnt}
     \addtocounter{figurecnt}{1}
     \bigskip}
 \xskaknewpgninfo[no]{initialfigure}
