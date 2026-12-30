@@ -1,0 +1,102 @@
+\chapter{The Flexible Move 4.Be3}
+% New Position
+\newchessgame[id=flexPirc]
+\mainline{1. e4 d6
+2. d4 Nf6
+3. Nc3 g6
+4. Be3}
+\newline
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=false]
+\caption*{Pirc}
+\end{figure}
+
+\newchessgame[id=flexModern]
+\mainline{1. e4 d6
+2. d4 g6
+3. Nc3 Bg7
+4. Be3}
+\newline
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=false]
+\caption*{Modern}
+\end{figure}
+
+\section{Critical Points}
+\begin{itemize}
+  \item 4.Be3 prevents an early c5. The opening can transpose
+  into many other Samisch, Hybrid Classical, or others.
+  \item White typical pawn moves are prophylactic: f2-f3, h2-h3, a2-a4, 
+  combined with attacking moves: f2-f4, g2-g4, and h2-(h3-)h4.
+  \item In the Modern, Black delays the development of the kings's knight, but this 
+  allows even more potential White setups.
+  \item In the Modern, Black does not immediately castle and prefers to 
+  advance his queenside pawns with c6 or a6 followed by b7-b5.
+  \item In the Classical Pirc, White provokes ...Ng4 which has 
+  been shown to be dangerous for Black.
+\end{itemize}
+
+\section{Common Positions}
+
+% New Position
+\newchessgame[id=dummyposition,
+setwhite={pa5,pb2,pc2,pd4,pe4,pf2,pg2,ph3,
+ra1,kd1,rh1,qd2,nc3,be3,nf3},
+addblack={pa7,pb7,pc6,pd6,pe7,pf7,pg6,ph7,
+ra8,bc8,re8,kg8,qc7,nd7,bg7,nf6}]
+\begin{figure}[H]
+\centering
+\captionsetup{justification=centering}
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=false]
+\caption*{Fig.\thefigurecnt\\ Position after prophylactic 9... Re8.
+
+\raggedright{According to theory, White is in a semi-zugzwang state, but the author doesn't understand
+this statement with respect to the position.}}
+\end{figure}
+
+\newchessgame[id=dummyposition,
+setwhite={pa2,pb2,pc2,pd4,pe4,pf3,pg5,ph4,
+ra1,ke1,bf1,ng1,rh1,nc3,qd2,be3},
+addblack={pa7,pb7,pc6,pd6,pe7,pf7,pg6,ph5,
+ra8,bc8,qd8,ke8,rh8,nd7,bg7,nh7}]
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=false]
+\caption*{Fig. \thefigurecnt \\Why is the h7 square useful for 
+Black's knight?}
+\end{figure}
+
+\newchessgame[id=dummyposition,
+setwhite={pa2,pb2,pc2,pd4,pe4,pf3,pg4,ph4,
+ra1,ke1,bf1,ng1,rh1,nc3,qd2,be3},
+addblack={pa7,pb5,pc6,pd6,pe7,pf7,pg6,ph6,
+ra8,bc8,qd8,ke8,rh8,nd7,bg7,nf6}]
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=false]
+\caption*{Fig. \thefigurecnt \\Position after 8... h6.\\8... h6 stops the
+White g and h pawns and blacks the kingside.}
+\end{figure}
+
+\newchessgame[id=dummyposition,
+setwhite={pa2,pb2,pc2,pd4,pe4,pf3,pg2,ph2,
+ra1,ke1,bf1,ng1,rh1,nc3,qd2,be3},
+addblack={pa7,pb5,pc6,pd6,pe7,pf7,pg6,ph5,
+ra8,nb8,bc8,qd8,ke8,rh8,bg7,nf6}]
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=false]
+\caption*{Fig. \thefigurecnt \\
+Black waits to develop his queenside knight to exchange his light squared
+bishop for White's kingside knight -- ... Bxh3}
+\end{figure}
+
+
