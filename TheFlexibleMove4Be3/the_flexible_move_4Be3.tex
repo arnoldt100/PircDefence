@@ -99,4 +99,96 @@ Black waits to develop his queenside knight to exchange his light squared
 bishop for White's kingside knight -- ... Bxh3}
 \end{figure}
 
+\section{Game 15 from "The Perfect Pirc-Modern"}
+\newchessgame[id=flexibleGamefifteen,
+white=Evgeni Janev,
+black=Viktor Moskalenko,
+storefen=flexibleGamefifteen,
+showmover=true]
+\fbox{\xskakgetgame{white} -- \xskakgetgame{black}}\\
+\mainline{1.e4 g6 2. d4 Bg7 3.Nc3 d6 }
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=true]
+\caption*{Fig. \thefigurecnt}
+\end{figure}
 
+Black can alternatively play 3... c6. This often transposes back to the
+main and some Caro-Kann variations.
+
+Variations Analysis: 3... c6\\
+\begin{multicols}{2}
+(a) \newchessgame[id=GameVarA,
+storefen=varA
+showmover=true]
+\mainline{1.e4 g6 2. d4 Bg7 3.Nc3 c6  4.Be3 d5 5.Nf3 dxe4 6.Nxe4 Nbd7 7.Bd3 Ngf6 $11}
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=true,
+tinyboard]
+\caption*{Fig. \thefigurecnt}
+\end{figure}
+
+(b) \newchessgame[id=GameVarB,
+storefen=varB
+showmover=true]
+\mainline{1.e4 g6 2. d4 Bg7 3.Nc3 c6  4.Be3 d5 5.e5 f6 $16}
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=true,
+tinyboard]
+\caption*{Fig. \thefigurecnt}
+\end{figure}
+
+(c) \newchessgame[id=GameVarC,
+storefen=varC
+showmover=true]
+\mainline{1.e4 g6 2. d4 Bg7 3.Nc3 c6  4.Be3 Nf6 5.f3 d6} We have transposed 
+gack to the main line.
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=true,
+tinyboard]
+\caption*{Fig. \thefigurecnt}
+\end{figure}
+
+(d) \newchessgame[id=GameVarD,
+storefen=varD
+showmover=true]
+\mainline{1.e4 g6 2. d4 Bg7 3.Nc3 c6  4.Be3 Nf6 5.Qd2 d5 \xskakcomment{ (or  6... O-O)}} 
+are possible deviations.
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=true,
+tinyboard]
+\caption*{Fig. \thefigurecnt}
+\end{figure}
+
+(e) \newchessgame[id=GameVarE,
+storefen=varE
+showmover=true]
+\mainline{1.e4 g6 2. d4 Bg7 3.Nc3 c6 4.Be3 Nf6 5.e5 Nd5 6.Nxd5 cxd5 7. Qf3 e6
+8.h4 d6 9.exd6 Qxd6 10.O-O-O h5 $1 $13}.
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=true,
+tinyboard]
+\caption*{Fig. \thefigurecnt}
+\end{figure}
+\end{multicols}
+End Variations Analysis: 3... c6\\
+
+\resumechessgame[id=flexibleGamefifteen]
+\mainline{4.Be3 c6 $5}
+\begin{figure}[H]
+\centering
+\lfigure % This is a command that increments the "figure" counter.
+\chessboard[showmover=true]
+\caption*{Fig. \thefigurecnt}
+\end{figure}
